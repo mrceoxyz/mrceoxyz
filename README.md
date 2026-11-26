@@ -14,7 +14,7 @@ smart living in Nigeria — one automated home at a time.
 - 🔌 **Hardware**: ESP32 relay modules + Raspberry Pi 4/5 as local MQTT broker
 - 📡 **Protocol**: Mosquitto MQTT with WebSocket bridge for real-time device control
 - 🌐 **Frontend**: Next.js 14 + TypeScript + Tailwind CSS — mobile-first dashboard
-- 🗄️ **Backend**: PostgreSQL + Prisma ORM, Node.js API layer
+- 🗄️ **Backend**: PostgreSQL + Prisma ORM, Node.js(NestJS) API layer
 - ⚡ **Edge Design**: Offline-first — works even when NEPA takes light
 
 ---
@@ -28,9 +28,9 @@ smart living in Nigeria — one automated home at a time.
 - Debugging: Logic Analyzers, Oscilloscopes, GDB
 
 **Software & Web**
-- Backend: Node.js, PostgreSQL, MySQL, MongoDB
-- Frontend: Next.js, JavaScript, HTML/CSS, Android
-- DevOps: Docker, Socket.io, REST APIs
+- Backend: Node.js, NestJS, PostgreSQL, MySQL, MongoDB
+- Frontend: Next.js, TypeScript, HTML/CSS, Android
+- DevOps: Docker, Socket.io, Kn8, REST APIs
 
 ---
 
